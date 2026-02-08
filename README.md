@@ -11,7 +11,16 @@ Healing Grounds is an open-source game where players heal creatures’ physical,
 
 # Healing Grounds: A Game of Restoration
 
-Welcome to *Healing Grounds*, an open-source game where the objective isn't to defeat monsters, but to heal creatures who are struggling with wounds to their body, mind, or spirit. As a healer, you wander a vast world, meeting creatures in need and helping them find peace, resilience, and connection.
+Welcome to *Healing Grounds*, an open-source game where the objective isn't to defeat monsters, but to heal creatures who are struggling with wounds to their body, mind, or spirit. As a healer, you wander a vast world, meeting creatures in need and helping them find peace, resilience, and connection. Healing Grounds is an open-source narrative game where progress comes not from combat, but from **attention, patience, and care**.
+
+You do not defeat creatures.  
+You meet them.  
+You observe them.  
+Sometimes, you help them heal.  
+Sometimes, you learn that healing means **not intervening**.
+
+This project explores what games can become when we replace violence with **restoration**, and optimization with **presence**.
+
 
 This game is currently in the early stages of development, and we are excited to collaborate with passionate contributors to bring this vision to life!
 
@@ -21,6 +30,26 @@ This game is currently in the early stages of development, and we are excited to
 Most games rely on a dynamic of confrontation, where creatures often exist simply to be defeated. *Healing Grounds* flips this idea, focusing instead on nurturing and healing. Imagine a world where every encounter can be a step toward restoration, where creatures have their own struggles and the player’s role is to empathize, understand, and support them in healing. 
 
 Each creature (including yourself) you meet has a unique blend of physical, psychological, and social traumas. Your goal is to help them overcome these wounds through actions of care, connection, and compassion. We hope to make this game a powerful reminder of the impact we can have by engaging with others thoughtfully and empathetically.
+
+## 🌍 Core Idea
+
+In Healing Grounds, the world is made of:
+- **Creatures**
+- **Environments**
+- **The protagonist (you)**
+
+All of them share internal **states**, organized into three dimensions:
+
+- 🩺 **Physical** (health, rhythm, stability…)
+- 🧠 **Psychological** (calm, safety, clarity…)
+- 🤝 **Social / Spiritual** (trust, recognition, harmony…)
+
+Each can suffer from **troubles**:
+- benign (they resolve naturally),
+- reparable (they require care),
+- irreversible (they demand adaptation rather than fixing).
+
+These troubles affect which actions are possible.
 
 ## Gameplay and Mechanics
 
@@ -36,6 +65,98 @@ In *Healing Grounds*, players will:
 - **Social Healing**: Introducing creatures to one another, facilitating friendships, or helping them find purpose.
 
 Some creatures may initially resist healing and may even react aggressively. These “boss” characters represent more challenging encounters, requiring greater effort, patience, and deeper understanding. Progress in *Healing Grounds* is marked by each successful healing interaction, building a world that becomes more vibrant and whole with each creature’s transformation.
+
+---
+
+## 🎮 How Gameplay Works (At a Systemic Level)
+
+There is no single “heal” button.
+
+Instead:
+- Actions affect **multiple internal states at once**
+- The same action can help… or harm
+- Some actions are blocked until the protagonist heals *themselves*
+- Presence, silence, repeated visits, or restraint can unlock paths
+
+Examples:
+- Meditating may reduce anxiety but also slow motivation
+- Encouraging someone may build trust… or trigger anger
+- Helping too early can create long-term damage
+- Doing nothing can sometimes be the correct choice
+
+The player learns by **reading behaviors**, not by solving explicit puzzles.
+
+---
+
+## 🧩 Why This Project Is Different
+
+Healing Grounds is not only a game — it is also:
+- an exploration of **care as gameplay**
+- a systemic approach to **emotional states**
+- a refusal of purely extractive or violent mechanics
+- a slow, contemplative, sometimes uncomfortable experience
+
+It draws inspiration from:
+- narrative games
+- ecology and care ethics
+- psychology (without gamifying therapy)
+- symbolic and metaphorical storytelling
+
+---
+
+
+## 🛠️ Current State
+
+The project is in **early development**.
+
+We are currently:
+- designing core systems (states, actions, consequences)
+- prototyping levels using **Twine / Tweego**
+- experimenting with slow, emergent mechanics
+
+This is intentionally **not** production-ready.
+
+---
+
+## 🤝 Who This Project Is For
+
+You might resonate with Healing Grounds if you are:
+- a game designer curious about non-violent mechanics
+- a developer interested in systemic storytelling
+- a writer, artist, or thinker drawn to care, ecology, or emotion
+- someone tired of optimizing damage and looking for meaning
+
+You do **not** need to be a professional gamedev to contribute.
+
+---
+
+## 🌱 How to Contribute
+
+There is no pressure and no recruitment agenda.
+
+You can:
+- explore the code or narrative experiments
+- discuss mechanics and ideas
+- prototype a small level
+- challenge assumptions
+- help shape the language of the project
+
+Start by opening an issue or discussion — even just to ask questions.
+
+---
+
+## 🧭 Philosophy
+
+Healing Grounds does not promise:
+- perfect healing
+- clear success states
+- moral superiority
+
+It accepts failure, ambiguity, irreversible wounds, the limits of care.
+
+Because healing is not about fixing everything.
+
+Sometimes, it is about **learning how to live with what remains**.
 
 ## Feature Wishlist
 
