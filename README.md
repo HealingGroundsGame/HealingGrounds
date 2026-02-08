@@ -20,7 +20,7 @@ This game is currently in the early stages of development, and we are excited to
 
 Most games rely on a dynamic of confrontation, where creatures often exist simply to be defeated. *Healing Grounds* flips this idea, focusing instead on nurturing and healing. Imagine a world where every encounter can be a step toward restoration, where creatures have their own struggles and the player’s role is to empathize, understand, and support them in healing. 
 
-Each creature you meet has a unique blend of physical, psychological, and social traumas. Your goal is to help them overcome these wounds through actions of care, connection, and compassion. We hope to make this game a powerful reminder of the impact we can have by engaging with others thoughtfully and empathetically.
+Each creature (including yourself) you meet has a unique blend of physical, psychological, and social traumas. Your goal is to help them overcome these wounds through actions of care, connection, and compassion. We hope to make this game a powerful reminder of the impact we can have by engaging with others thoughtfully and empathetically.
 
 ## Gameplay and Mechanics
 
